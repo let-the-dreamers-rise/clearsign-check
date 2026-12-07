@@ -838,3 +838,115 @@ transactions checked 0, findings before 0, after 0, removed by the fix 0
 
 transactions checked 0, findings before 0, after 0, removed by the fix 0
 
+
+## eebad0b fix(sushi): let RedSnwapper snwap carry ETH in msg.value (#3309)
+
+transactions checked 5, findings before 0, after 0, removed by the fix 0
+
+
+## 07dd06f fix(kyberswap): show native value on MetaAggregationRouterV2 swap (#3160)
+
+transactions checked 10, findings before 0, after 0, removed by the fix 0
+
+
+## 0978832 fix(morpho): rename three Gauntlet descriptors whose names differ from others only in letter case (#3212)
+
+transactions checked 11, findings before 3, after 0, removed by the fix 3
+
+- INFLOW_TOKEN_NOT_SHOWN chain 8453 0x236919f11ff9ea9550a4287696c2fc9e18e6e890 tx 0x57fda86522125eca30d2cef07effec6136d143db3ac02c72961513294e745a19: signer receives 10.065043 USDC, the screen names other assets but not this one
+- INFLOW_TOKEN_NOT_SHOWN chain 130 0x38f4f3b6533de0023b9dcd04b02f93d36ad1f9f9 tx 0xff74b18b19974d41588403bcbc9eb03b8337d7a1130a80e027ba189291be5a1b: signer receives 109377.872261 USDC, the screen names other assets but not this one
+- INFLOW_TOKEN_NOT_SHOWN chain 130 0x830898200f0e8be8dc1c9a836f4ab29ecedf76eb tx 0x5c86adaf7a7f795e5e72ba6f5c3cc7b843d3a4596d47bdd84bccdf16b617f6b6: signer receives 128.287271781304881319 WETH, the screen names other assets but not this one
+
+## 53d86dc fix(flyingtulip): Cyfrin Audit name the paid token, render amounts, show interpolated fields (#3026)
+
+transactions checked 33, findings before 9, after 5, removed by the fix 9
+
+- AMOUNT_IN_BASE_UNITS chain 146 0x137d66e0a5d4ceee0a7eda011bc3aa94931c7234 tx 0x22d7a6d375aad929d4338cdbe1f50f4fb536f7377044dc5cbc50e678bdb83a87: 'ftUSD amount' shows 9020293, the raw base-unit count of 9.020293 ftUSD, with no unit
+- AMOUNT_IN_BASE_UNITS chain 146 0x137d66e0a5d4ceee0a7eda011bc3aa94931c7234 tx 0x428c22fec6910d8f6865f8444397507a3222c8c9b645e9fcb73d03d5f19835ca: 'ftUSD amount' shows 9020293, the raw base-unit count of 9.020293 ftUSD, with no unit
+- AMOUNT_IN_BASE_UNITS chain 146 0xb9b23b0555b8066f3d5954ea6c679a02339f78dc tx 0xc98c03f56d746abd528d34a3851c3515e252baac4cdafa4a7615b6fd320d27fc: 'ftUSD amount' shows 8438969, the raw base-unit count of 8.438969 ftUSD, with no unit
+- AMOUNT_IN_BASE_UNITS chain 146 0xabd838e9977fc76430d637ed35eccfaf178ce071 tx 0x3b0481985d2a1622056e85cbfec88c113d2b817e2e9cba1dfe1ceb79983f3fe3: 'FT amount' shows 1109374479553920000, the raw base-unit count of 1.10937447955392 FT, with no unit
+- AMOUNT_IN_BASE_UNITS chain 1 0xba49d0ac42f4fba4e24a8677a22218a4df75ebaa tx 0x03fc383d03a15ce21a2ebec09ebbbeb762aab00b2cf83bedc14e3b0514e367d5: 'FT amount' shows 59508900000000000000000, the raw base-unit count of 59508.9 FT, with no unit
+- AMOUNT_IN_BASE_UNITS chain 1 0xba49d0ac42f4fba4e24a8677a22218a4df75ebaa tx 0xa93047edbc275cfbf16ce16ae2f3aa2740a729d25cdf806e8cf60153e12b2a4f: 'FT amount' shows 10000000000000000000000, the raw base-unit count of 10000 FT, with no unit
+- AMOUNT_IN_BASE_UNITS chain 1 0xba49d0ac42f4fba4e24a8677a22218a4df75ebaa tx 0x302a7e8c92822968039082226b03671f05d8b70738dc9fa3c0b11b0ff913cf61: 'FT amount' shows 195959000000000000000000, the raw base-unit count of 195959 FT, with no unit
+- AMOUNT_IN_BASE_UNITS chain 1 0xba49d0ac42f4fba4e24a8677a22218a4df75ebaa tx 0xfbf153248a0266b5af3d878f8d71c21de06cc127316db82575d352ad507b7ffd: 'FT amount' shows 100000000000000000000000, the raw base-unit count of 100000 FT, with no unit
+- AMOUNT_IN_BASE_UNITS chain 1 0xba49d0ac42f4fba4e24a8677a22218a4df75ebaa tx 0x76ab64d00a72e311a5ec51d4089c1fd46a2a3072c23d43f61b95f3df476151b4: 'FT amount' shows 27238154070000000000000, the raw base-unit count of 27238.15407 FT, with no unit
+
+## 885cdab fix(swissborg): name the destination chain of the BORG bridge (#3020)
+
+transactions checked 3, findings before 0, after 0, removed by the fix 0
+
+
+## e12d120 fix(kyberswap): Cyfrin Audit show a zero dstReceiver as the sender (#3015)
+
+transactions checked 10, findings before 0, after 0, removed by the fix 0
+
+
+## 7e0acd2 fix(uniswap): Cyfrin Audit show unlimited input caps and native ETH outputs (#3013)
+
+transactions checked 5, findings before 0, after 0, removed by the fix 0
+
+
+## 36859b2 fix(morpho): Cyfrin Audit render Morpho Blue amounts and name the msolvBTCbbn underlying (#3022)
+
+transactions checked 26, findings before 1, after 1, removed by the fix 0
+
+
+## eec6c25 fix(aave): allow contract addresses in the position-manager fields (#3024)
+
+transactions checked 36, findings before 0, after 0, removed by the fix 0
+
+
+## ab80dff fix(quickswap): show the native amount sent and the approveMax flag (#3021)
+
+transactions checked 1, findings before 0, after 0, removed by the fix 0
+
+
+## 08546bb fix(serenita): Cyfrin Audit label the receiver of the vault shares (#3018)
+
+transactions checked 1, findings before 0, after 0, removed by the fix 0
+
+
+## b51227d fix(lido): Cyfrin Audit declare the address(0) owner sentinel, and state the scope of setApprovalForAll (#2989)
+
+transactions checked 19, findings before 3, after 3, removed by the fix 0
+
+
+## 21bcd0f fix(aave): render the repayETH "repay all" sentinel as the withdraw fields do (#2996)
+
+transactions checked 32, findings before 0, after 0, removed by the fix 0
+
+
+## c7ef193 fix(p2p): show the client config and decode the withdrawal credentials (#2987)
+
+transactions checked 5, findings before 0, after 0, removed by the fix 0
+
+
+## 175e8cf fix(safe): display the Safe singleton on proxy creation (#2908)
+
+transactions checked 33, findings before 10, after 10, removed by the fix 0
+
+
+## f89b4ff fix(lombard): show unlimited LBTC allowances as "Unlimited" (#2892)
+
+transactions checked 19, findings before 0, after 0, removed by the fix 0
+
+
+## 005e1df fix(aave, flyingtulip): Clip threshold values (#2870)
+
+transactions checked 79, findings before 0, after 0, removed by the fix 0
+
+
+## c805fb4 fix(midas): apply label and intent fixes to v2 descriptors (#2217)
+
+transactions checked 0, findings before 0, after 0, removed by the fix 0
+
+
+## 7a7469d fix(okx): remove extraData from excluded for functions with unnamed param
+
+transactions checked 0, findings before 0, after 0, removed by the fix 0
+
+
+## f59426f fix(okx): apply fixes to renamed v1.0.7 file
+
+transactions checked 0, findings before 0, after 0, removed by the fix 0
+
